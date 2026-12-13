@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>"Book Donation Form"</title>
+    </head>
+
+    <body>
+        <h1>Book Donation Form</h1>
+        <p>fill out the following form to donate a book!</p>
+
+        <form>
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <label>Your Name</label><br>
+                <input type="text" id="name" placeholder="Enter full name"><br><br>
+
+                <label>Your Phone Number</label><br>
+                <input type="text" id="number" placeholder="Enter phone number here"><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your Visit</legend>
+
+                <label>When will you come?</label><br>
+                <input type="date" id="dod"><br>
+
+                <label>Amount of Books donating</label><br>
+                <input type="radio" name="amount" value="1-5">1 to 5<br>
+                <input type="radio" name="amount" value="5-10">5 to 10<br>
+                <input type="radio" name="amount" value="above 10">more than 10<br><br>
+
+                <label>Categories</label><br>
+                    <input type="checkbox" value="fic">Fiction<br>
+                    <input type="checkbox" value="scifi">Science-Fiction<br>
+                    <input type="checkbox" value="Mystery">Mystery<br>
+                    <input type="checkbox" value="rom">Romance or Rom-Com<br>
+                    <input type="checkbox" value="fan">Fantasy<br>
+                    <input type="checkbox" value="smth-else">None of the above<br><br>
+                <label>Extra Information / Side Note</label>
+                <input type="textarea" id="notes" rows="3" cols="35" placeholder="e.g books are damaged"><br><br>
+            </fieldset>
+
+            <input type="submit" value="Submit">
+
+        </form>
+    </body>
+</html>
